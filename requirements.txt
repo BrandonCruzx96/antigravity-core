@@ -1,0 +1,4 @@
+moviepy
+gTTS
+python-dotenv
+google-generativeai
